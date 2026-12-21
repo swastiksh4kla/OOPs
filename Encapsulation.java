@@ -16,7 +16,7 @@ class Car{
     }
 }
 
-public class encapsu {
+public class Encapsulation {
     public static void main(String[] args) {
         Car c1 = new Car("Honda");
 
