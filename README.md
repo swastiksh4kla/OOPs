@@ -33,10 +33,10 @@ The 4 pillars of OOP are Inheritance, Polymorphism, Abstraction and Encapsulatio
 # POLYMORPHISM
 ->Poly stands for many and morph stands for forms
 ->Run Time Polymorphism also called method overriding: Function is overridden. 
-    On runtime compiler identifies overridden function.
+  On runtime compiler identifies overridden function.
 ->Compile Time Polymorphism also called method overloading: More than 1 function with same name 
-    but different number of parameters or their type. Which function is to call is determined at the time of compilation.
-->super keyword allows to use the parent's original behavior even after overriding
+  but different number of parameters or their type. Which function is to call is determined at the time of compilation.
+  ->super keyword allows to use the parent's original behavior even after overriding
     in method, super can be placed anywhere, but in constructor, it must placed at top
     super.start();
 
