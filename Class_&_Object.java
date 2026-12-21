@@ -19,7 +19,7 @@ class Car{  // A blueprint that defines data and actions. It doesn't take memory
     }
 }
 
-public class construct {
+public class ClassAndObject {
     public static void main(String[] args) {
 
         //Creating objects
